@@ -33,7 +33,7 @@ app.use((err, req, res, next) => {
 });
 
 // Handle 404 Route Not Found
-app.use('*', (req, res) => {
+app.use((req, res) => {
     res.status(404).json({ message: 'Route Not Found' });
 });
 
